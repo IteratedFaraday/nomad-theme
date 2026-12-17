@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.faraday.nomad.constellation.splash",
+    "Name": "NOMAD Constellation Splash",
+    "Description": "Orbital navigation wallpaper and a restrained NOMAD desktop startup display",
+    "Version": "2.0.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Faraday"
+      }
+    ]
+  },
+  "X-Plasma-APIVersion": 2
+}

@@ -1,0 +1,11 @@
+{
+  "KPackageStructure": "KWin/Decoration",
+  "KPlugin": {
+    "Id": "org.faraday.nomad.orbit",
+    "Name": "NOMAD Constellation Frame (traffic lights)",
+    "Description": "Matte frames with left-hand livery traffic-light buttons and a centred title",
+    "Version": "1.0",
+    "License": "GPL-2.0-or-later",
+    "Authors": [{"Name": "Faraday"}, {"Name": "KDE contributors"}]
+  }
+}

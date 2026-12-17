@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Id": "NomadOrbitalGlass",
+    "Name": "NOMAD Orbital Glass",
+    "Description": "A rounded, quiet evolution of Orbital Console",
+    "Version": "3.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Faraday"
+      }
+    ]
+  },
+  "X-Plasma-API": "5.0"
+}

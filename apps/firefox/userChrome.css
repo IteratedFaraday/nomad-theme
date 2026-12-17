@@ -1,0 +1,93 @@
+/* BEGIN NOMAD CONSTELLATION: browser chrome backgrounds and borders only */
+:root {
+  --lwt-accent-color: #0e1419 !important;
+  --lwt-accent-color-inactive: #0e1419 !important;
+  --toolbox-bgcolor: #0e1419 !important;
+  --toolbox-bgcolor-inactive: #0e1419 !important;
+  --toolbar-bgcolor: #161d24 !important;
+  --tab-selected-bgcolor: #202932 !important;
+  --toolbar-field-background-color: #0e1419 !important;
+  --toolbar-field-focus-background-color: #0e1419 !important;
+  --toolbar-field-border-color: #2a343e !important;
+  --toolbar-field-focus-border-color: #e6b169 !important;
+  --urlbar-box-bgcolor: #0e1419 !important;
+  --arrowpanel-background: #161d24 !important;
+  --arrowpanel-border-color: #2a343e !important;
+  --chrome-content-separator-color: #2a343e !important;
+  --sidebar-background-color: #0e1419 !important;
+  --sidebar-border-color: #2a343e !important;
+}
+/* END NOMAD CONSTELLATION */
+/* BEGIN NOMAD ORBITAL: Firefox window controls */
+/* Style Firefox's own buttons; native commands, labels and tab behavior remain. */
+:root:not([inFullscreen]) .titlebar-buttonbox-container {
+  order: -1 !important;
+  margin-inline: 6px 8px !important;
+}
+:root:not([inFullscreen]) #TabsToolbar > .titlebar-spacer[type="pre-tabs"] {
+  display: none !important;
+}
+.titlebar-buttonbox {
+  gap: 0 !important;
+  margin-inline: 0 !important;
+}
+.titlebar-button {
+  appearance: none !important;
+  min-width: 20px !important;
+  max-width: 20px !important;
+  min-height: 22px !important;
+  padding: 0 4px !important;
+  margin: 0 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+}
+.titlebar-close {
+  order: 0 !important;
+  --nomad-light: #d18672;
+  --nomad-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' viewBox='0 0 7 7'%3E%3Cpath d='M1 1l5 5M6 1L1 6' fill='none' stroke='%230e1419' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.titlebar-min {
+  order: 1 !important;
+  --nomad-light: #e6b169;
+  --nomad-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' viewBox='0 0 7 7'%3E%3Cpath d='M1 3.5h5' fill='none' stroke='%230e1419' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.titlebar-max, .titlebar-restore {
+  order: 2 !important;
+  --nomad-light: #6f8fa8;
+  --nomad-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' viewBox='0 0 7 7'%3E%3Cpath d='M1 3.5h5M3.5 1v5' fill='none' stroke='%230e1419' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.titlebar-button > .toolbarbutton-icon {
+  box-sizing: border-box !important;
+  width: 12px !important;
+  height: 12px !important;
+  min-width: 12px !important;
+  min-height: 12px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  border: 1px solid color-mix(in srgb, var(--nomad-light), #000 20%) !important;
+  background-color: var(--nomad-light) !important;
+  background-image: none !important;
+  background-position: center !important;
+  background-size: 7px 7px !important;
+  background-repeat: no-repeat !important;
+  list-style-image: none !important;
+  transition: none !important;
+}
+.titlebar-buttonbox:hover .titlebar-button > .toolbarbutton-icon {
+  background-image: var(--nomad-glyph) !important;
+}
+:root:-moz-window-inactive .titlebar-button > .toolbarbutton-icon {
+  background-color: #3a444c !important;
+  border-color: #2e363d !important;
+}
+:root:-moz-window-inactive .titlebar-button:hover > .toolbarbutton-icon {
+  background-color: var(--nomad-light) !important;
+}
+.titlebar-button:active > .toolbarbutton-icon { opacity: .75 !important; }
+.titlebar-button:focus-visible > .toolbarbutton-icon {
+  outline: 2px solid #94a1aa !important;
+  outline-offset: 2px !important;
+}
+/* END NOMAD ORBITAL: Firefox window controls */

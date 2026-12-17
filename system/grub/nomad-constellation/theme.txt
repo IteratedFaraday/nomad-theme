@@ -1,0 +1,31 @@
+# NOMAD Constellation. Native GRUB components; boot entries are unchanged.
+title-text: ""
+desktop-image: "orbital-wallpaper.png"
+desktop-color: "#0e1419"
+message-font: "NOMAD Regular 20"
+message-color: "#dce0d4"
+message-bg-color: "#0e1419"
+terminal-font: "NOMAD Regular 20"
+
++ image { left = 8% top = 15% width = 48 height = 48 file = "livery.png" }
++ label { left = 12% top = 15% width = 40% height = 48 text = "NOMAD" font = "NOMAD Regular 32" color = "#dce0d4" }
++ label { left = 8% top = 24% width = 42% height = 24 text = "ORBITAL SYSTEMS / BOOT" font = "NOMAD Regular 14" color = "#94a1aa" }
++ boot_menu {
+  left = 8%
+  top = 34%
+  width = 42%
+  height = 40%
+  item_font = "NOMAD Regular 20"
+  selected_item_font = "NOMAD Regular 20"
+  item_color = "#dce0d4"
+  selected_item_color = "#e6b169"
+  item_height = 42
+  item_padding = 10
+  item_spacing = 6
+  icon_width = 0
+  icon_height = 0
+  item_icon_space = 0
+  scrollbar = false
+}
++ label { id = "__timeout__" left = 8% top = 78% width = 42% height = 24 text = "Starting in %d seconds" font = "NOMAD Regular 14" color = "#94a1aa" }
++ label { left = 8% top = 84% width = 44% height = 24 text = "Arrow keys select  /  Enter boots" font = "NOMAD Regular 14" color = "#94a1aa" }

@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=NOMAD Orbital Console
+Description=Orbital navigation wallpaper with native Breeze sign-in controls
+Author=Faraday; KDE Visual Design Group
+Copyright=KDE Visual Design Group; Faraday
+License=CC-BY-SA
+Type=sddm-theme
+Version=1.0
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=nomad-orbital
+Theme-API=2.0
+QtVersion=6
